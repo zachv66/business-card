@@ -1,0 +1,99 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font: Courier New;
+         background-image: url("https://www.arsenal.com/sites/default/files/styles/link_image_extra_large/public/images/Stadium-outside.png?auto=webp&itok=nGTfR7W2");
+         background-repeat:no-repeat;
+         background-size:cover;
+         background-position:center;
+}
+
+div h3, div p, div h4 {
+  transition: color 0.3s ease;
+  cursor: default;
+}
+
+div h3:hover {
+  color: goldenrod;
+}
+
+div p:hover {
+  color: goldenrod;
+}
+
+div h4:hover {
+  color: goldenrod;
+}
+
+
+.zach {
+    width: 150px;
+    opacity: .99;
+    border-radius: 16px;
+}
+
+.arsenal{
+    position: absolute;
+    bottom:50px;
+    right:100px;
+    width:70px;
+    height:auto;
+}
+
+.arsenal {
+  position: absolute;
+  bottom: 50px;
+  right: 100px;
+  width: 70px;
+  height: auto;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.arsenal:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 10px gold);
+}
+
+
+.card {
+    width: 350px;
+    margin: 0 auto;
+    padding: 25px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 16px;
+    text-align: center;
+    background-color: rgba(211,211,211,0.95);
+    color: solid black;
+    border-bottom: 8px goldenrod;
+    border-bottom-style:ridge;
+    
+    
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
